@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# OS junk
+Thumbs.db
+*.swp
+*.swo
+
+# Agent-specific (user should configure these themselves)
+.env
+*.key
+*.pem
+*credentials*
